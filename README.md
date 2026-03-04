@@ -1,5 +1,4 @@
-# coffeeco-sales-analysis
-This is a report that gives data driven insights into coffee co's sales data, customer behavior, product performance and city level revenue analysis. It delivers insights to support data driven business growth and strategy.
+# CoffeeCo Sales Analysis Report
 
 ## Executive Summary
 CoffeeCo required a detailed analysis to provide the CEO with insights that will guide business strategy. The analysis was conducted to determine customer behavior as well as product purchase performance. The findings show that there is a generally very good rating, with the average customer rating at 4 out of 5. The best-selling product, which generated approximately 1.2M INR, is the Cold Brew Coffee Pack, with a significantly higher sales contribution than the second-placed Coffee Beans. The analysis also found that Aditi Gupta is the store's top customer, both in terms of items purchased and total sales amount.
